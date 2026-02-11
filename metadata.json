@@ -1,0 +1,7 @@
+{
+  "name": "GlobalMed Pathway",
+  "description": "A production-ready platform for medical students providing verified roadmaps, scholarships, and career opportunities from official global sources like WHO, NHS, and DAAD.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
